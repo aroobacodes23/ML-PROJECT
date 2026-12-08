@@ -1,8 +1,8 @@
 # 🤖 Machine Learning Semester Project
 
-Welcome to my **Machine Learning Semester Project** repository! This repository contains the assignments, practical implementations, and final project completed as part of my Machine Learning course.
+This repository contains the assignments, practical implementations, and final project completed as part of my Machine Learning course.
 
-Throughout this semester, I will explore fundamental machine learning concepts, work with real-world datasets, perform data analysis, implement machine learning algorithms, and evaluate model performance.
+Throughout this semester, I  explored fundamental machine learning concepts, work with real-world datasets, perform data analysis, implement machine learning algorithms, and evaluate model performance.
 
 ---
 
